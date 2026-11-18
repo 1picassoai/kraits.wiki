@@ -9,6 +9,6 @@
 
 ## Quick Links
 
-- **Latest Release:** [Kraits v0.6.28 — Repo Adaptor](https://github.com/1picassoai/kraits/releases/tag/v0.6.28) (signed tag `v0.6.28` at commit `e522287`, Windows binary SHA-256 `EE9F71CB7B6EE21B647A9B8401EB26FAF35D750BF15CF12D8CBAE8851EB41E3C`)
+- **Latest Release:** [Kraits v0.6.28 — Repo Adaptor](https://github.com/1picassoai/kraits/releases/tag/v0.6.28) (signed tag `v0.6.28` at commit `e522287`)
 - **Adaptor Docs:** [`kraits-adaptor/README.md`](https://github.com/1picassoai/kraits/blob/main/kraits-adaptor/README.md)
 - **macOS Plugin Build Notes:** [`BUILD.md`](https://github.com/1picassoai/kraits/blob/main/BUILD.md)

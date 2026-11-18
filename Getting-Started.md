@@ -3,7 +3,7 @@
 ## 1. Prerequisites
 
 - A running `llama-server` (`llama.cpp`) instance with tool calling enabled (`--jinja`), e.g. on `http://127.0.0.1:8099`
-- Rust toolchain (`cargo`) to compile `kraits-adaptor` (zero external crate dependencies in `Cargo.toml`) — or download the prebuilt Windows binary from [Release v0.6.28](https://github.com/1picassoai/kraits/releases/tag/v0.6.28)
+- Rust toolchain (`cargo`) on macOS to compile `kraits-adaptor` from source (zero external crate dependencies in `Cargo.toml`)
 - `git` and `python -m pytest` on `PATH` when running Python test verification gates
 
 ## 2. Build & Unit Test
